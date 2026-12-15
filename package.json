@@ -1,0 +1,12 @@
+{
+  "name": "nano-raft-lite",
+  "version": "1.0.0",
+  "description": "Zero-dependency Raft consensus state machine and deterministic cluster simulator for Node.js",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.js"
+  },
+  "license": "MIT"
+}
